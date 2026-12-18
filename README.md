@@ -3,11 +3,11 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![.NET Version](https://img.shields.io/badge/.NET-7.0+-blue)](https://dotnet.microsoft.com/)
 [![Status](https://img.shields.io/badge/Status-Production-brightgreen)](https://smartlabeler.runasp.net)
-[![GitHub](https://img.shields.io/badge/GitHub-abda--24-black)](https://github.com/abda-24)
+[![GitHub](https://img.shields.io/badge/GitHub-Elbanna1-black)](https://github.com/)
 
 **🌐 Live Demo:** https://smartlabeler.runasp.net  
 **📚 API Documentation:** https://smartlabeler.runasp.net/swagger/index.html  
-**💻 Source Code:** https://github.com/abda-24/smartLaper
+**💻 Source Code:** https://github.com//smartLaper
 
 ---
 
@@ -176,7 +176,7 @@ Before installation, ensure you have:
 ### Step 1: Clone Repository
 
 ```bash
-git clone https://github.com/abda-24/smartLaper.git
+git clone https://github.com//smartLaper.git
 cd smartLaper
 ```
 
@@ -791,7 +791,7 @@ public async Task RankingService_CalculateUncertainty_ReturnsValidScore()
 
 This is a personal production project. For feedback or bug reports:
 
-1. **GitHub Issues**: https://github.com/abda-24/smartLaper/issues
+1. **GitHub Issues**: https://github.com//smartLaper/issues
 2. **Email**: contact.elbana@gmail.com
 3. **LinkedIn**: linkedin.com/in/abdullah-elbana
 
@@ -811,7 +811,7 @@ Backend .NET Developer | ASP.NET Core Specialist
 - 📧 **Email:** contact.elbana@gmail.com
 - 📱 **Phone:** +201026568617
 - 🔗 **LinkedIn:** [linkedin.com/in/abdullah-elbana](https://linkedin.com/in/abdullah-elbana)
-- 🐙 **GitHub:** [github.com/abda-24](https://github.com/abda-24)
+- 🐙 **GitHub:** [github.com/](https://github.com/)
 - 🌐 **Portfolio:** [smartlabeler.runasp.net](https://smartlabeler.runasp.net)
 
 ---
@@ -829,7 +829,7 @@ Backend .NET Developer | ASP.NET Core Specialist
 ## 📞 Support
 
 Need help? Reach out:
-- 💬 **GitHub Issues**: https://github.com/abda-24/smartLaper/issues
+- 💬 **GitHub Issues**: https://github.com//smartLaper/issues
 - 📧 **Email**: contact.elbana@gmail.com
 - 📱 **WhatsApp**: +201026568617
 
@@ -839,7 +839,7 @@ Need help? Reach out:
 
 **Built with ❤️ using ASP.NET Core**
 
-⭐ If you find this project helpful, please give it a star on [GitHub](https://github.com/abda-24/smartLaper)!
+⭐ If you find this project helpful, please give it a star on [GitHub](https://github.com//smartLaper)!
 
 </div>
 
